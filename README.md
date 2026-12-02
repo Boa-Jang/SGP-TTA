@@ -2,6 +2,8 @@
 
 **Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures**
 
+> **New!** Accepted at **AAAI 2027**.
+
 <div align="center">
   <img width="100%" alt="SGP-TTA Overview" src="overview.png">
 </div>
