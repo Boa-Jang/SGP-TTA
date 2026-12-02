@@ -198,11 +198,11 @@ SGPTTA/
 If this code is helpful for your research, please cite:
 
 ```bibtex
-@article{jang2026sgptta,
-  title   = {Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures},
-  author  = {Jang, Boa and Lee, JunGyu and Lee, Gwanho and Choi, Jinwook and Kim, Young-Gon},
-  year    = {2026},
-  note    = {Under review}
+@inproceedings{jang2027sgptta,
+  title     = {Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures},
+  author    = {Jang, Boa and Lee, JunGyu and Lee, Gwanho and Choi, Jinwook and Kim, Young-Gon},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year      = {2027}
 }
 ```
 
