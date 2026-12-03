@@ -210,4 +210,4 @@ If this code is helpful for your research, please cite:
 
 ## License
 
-See [`LICENSE`](LICENSE).
+This code and the released checkpoints are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (Attribution-NonCommercial 4.0 International): you may use, share and adapt them for **non-commercial** purposes with appropriate credit (cite the paper above). Commercial use requires separate written permission from the copyright holder (Boa Jang). See [`LICENSE`](LICENSE).
