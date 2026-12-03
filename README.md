@@ -2,6 +2,8 @@
 
 **Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures**
 
+> **New!** Accepted at **AAAI 2027**.
+
 <div align="center">
   <img width="100%" alt="SGP-TTA Overview" src="overview.png">
 </div>
@@ -13,7 +15,7 @@ aerial imagery, and similar. It adapts a source-domain model to each
 incoming target-domain image without any labels and without touching
 the training pipeline.
 
-**Project page:** https://boa-jang.github.io/SGPTTA/
+**Project page:** https://boa-jang.github.io/SGP-TTA/
 
 ## Method
 
@@ -198,11 +200,11 @@ SGPTTA/
 If this code is helpful for your research, please cite:
 
 ```bibtex
-@article{jang2026sgptta,
-  title   = {Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures},
-  author  = {Jang, Boa and Lee, JunGyu and Lee, Gwanho and Choi, Jinwook and Kim, Young-Gon},
-  year    = {2026},
-  note    = {Under review}
+@inproceedings{jang2027sgptta,
+  title     = {Skeleton-Guided Progressive Test-Time Adaptation for Thin Curvilinear Structures},
+  author    = {Jang, Boa and Lee, JunGyu and Lee, Gwanho and Choi, Jinwook and Kim, Young-Gon},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year      = {2027}
 }
 ```
 
